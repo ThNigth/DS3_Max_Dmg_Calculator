@@ -1,5 +1,7 @@
 package com.thnigth.ds3;
 
+import javax.swing.SwingUtilities;
+import java.awt.GraphicsEnvironment;
 import java.util.Locale;
 import java.util.Scanner;
 
@@ -7,6 +9,19 @@ public final class Main {
     public static void main(String[] args) {
         Locale.setDefault(Locale.US);
 
+        if (args.length > 0 && "--cli".equals(args[0])) {
+            runCli();
+            return;
+        }
+        if (GraphicsEnvironment.isHeadless()) {
+            System.err.println("No hay entorno grafico disponible. Ejecuta con --cli para usar la consola.");
+            System.exit(1);
+        }
+
+        SwingUtilities.invokeLater(() -> new CalculatorWindow().setVisible(true));
+    }
+
+    private static void runCli() {
         try (Scanner scanner = new Scanner(System.in)) {
             CatalogLoader catalog = new CatalogLoader();
             CharacterStats stats = readStats(scanner);
