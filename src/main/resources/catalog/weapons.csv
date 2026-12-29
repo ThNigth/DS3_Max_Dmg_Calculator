@@ -1,0 +1,10 @@
+name,baseDamage,requiredStrength,requiredDexterity,requiredIntelligence,requiredFaith,strengthScaling,dexterityScaling,intelligenceScaling,faithScaling
+Sellsword Twinblades,99,10,16,0,0,0.2,0.6,0,0
+Lothric Knight Sword,103,11,18,0,0,0.4,0.4,0,0
+Exile Greatsword,148,24,16,0,0,0.6,0.4,0,0
+Dragonslayer Grataxe,274,40,0,0,0,0.4,0.2,0,0.4
+Fume Ultra Greatsword,149,50,10,0,0,1.0,0.2,0,0
+Astora Greatsword,132,16,18,0,0,0.4,0.6,0,0
+Hollowslayer Greatsword,145,14,18,0,0,0.4,0.6,0,0
+Ringed Knight Paired Greatsword,196,40,15,0,0,0.6,0.2,0.2,0.2
+Moonlight Greatsword,199,16,11,26,0,0.2,0,0.6,0
